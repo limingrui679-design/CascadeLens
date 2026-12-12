@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:0e7a9b09-afb6-56c7-9c65-1c488b9648a6",
+  "serialNumber": "urn:uuid:0d349fc1-5264-59da-9058-d60dabbde142",
   "version": 1,
   "metadata": {
     "timestamp": "2026-08-20T00:00:00.000Z",
@@ -38,7 +38,7 @@
       },
       {
         "name": "cascadelens:packageLockSha256",
-        "value": "ed7906e60b0fa4d4279496d8777481127ef0f97aed12e89d20d12fed148a4413"
+        "value": "8821828e1f4f27daea08cbea967607fbc19a959d3b087ae90ded7c95eaf97c05"
       }
     ]
   },
@@ -662,34 +662,6 @@
     {
       "type": "library",
       "name": "@cloudflare/kv-asset-handler",
-      "version": "0.5.0",
-      "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fkv-asset-handler@0.5.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT OR Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/@cloudflare/vite-plugin/node_modules/@cloudflare/kv-asset-handler"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-jxQYkj8dSIzc0cD6cMMNdOc1UVjqSqu8BZdor5s8cGjW2I8BjODt/kWPVdY+u9zj3ms75Q5qaZgnxUad83+eAg=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/kv-asset-handler/-/kv-asset-handler-0.5.0.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "@cloudflare/kv-asset-handler",
       "version": "0.5.1",
       "scope": "excluded",
       "purl": "pkg:npm/%40cloudflare%2Fkv-asset-handler@0.5.1",
@@ -746,9 +718,9 @@
     {
       "type": "library",
       "name": "@cloudflare/vite-plugin",
-      "version": "1.70.1",
+      "version": "1.72.2",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fvite-plugin@1.70.1",
+      "purl": "pkg:npm/%40cloudflare%2Fvite-plugin@1.72.2",
       "licenses": [
         {
           "license": {
@@ -763,20 +735,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-a17DWG4xPeIpdSAOrF4QwTPQhSAiRzKLU5kr7/aNWrHt4xC/SAIDGX2JYq1v4mG53XxWvoaM2c3jlZeRGuo7/Q=="
+          "value": "sha512-iIAtF0c5hirGXBeb4kLGBqDvUivTIJ01bJ4KyxKmv78Q5GROWznMrK6WIYbEKHEY7GrXbuuHbgU4PhHWF+NdHg=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/vite-plugin/-/vite-plugin-1.70.1.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/vite-plugin/-/vite-plugin-1.72.2.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "@cloudflare/workerd-darwin-64",
-      "version": "1.20261117.1",
+      "version": "1.20261201.1",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-darwin-64@1.20261117.1",
+      "purl": "pkg:npm/%40cloudflare%2Fworkerd-darwin-64@1.20261201.1",
       "licenses": [
         {
           "license": {
@@ -791,48 +763,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-qfAYw6iPoey0BmPsp4z5ARWOa+XSBD3gQzmcBI2ql9pKTSA5eEC8F1oI6BIk/FVguhomfSn5gS4RzbWhTd/EpQ=="
+          "value": "sha512-3zYOvrvOa2sPrNygPEsrODlvGwq20znmw2pWndOSKPWg2cepdBZfmty90/GhWJJXxmZk6ZSNORFsUEqGTjIBjQ=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-darwin-64/-/workerd-darwin-64-1.20261117.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "@cloudflare/workerd-darwin-64",
-      "version": "1.20261119.1",
-      "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-darwin-64@1.20261119.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/@cloudflare/workerd-darwin-64"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-yotoiTGXCl1gTRX+y5ZWSAmzAg6CcBJXhJL6C1DGWUhsjjezNe8FdzraNsefVTOeKsOid2EC+hqOzewczKLvmQ=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-darwin-64/-/workerd-darwin-64-1.20261119.1.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/workerd-darwin-64/-/workerd-darwin-64-1.20261201.1.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "@cloudflare/workerd-darwin-arm64",
-      "version": "1.20261117.1",
+      "version": "1.20261201.1",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-darwin-arm64@1.20261117.1",
+      "purl": "pkg:npm/%40cloudflare%2Fworkerd-darwin-arm64@1.20261201.1",
       "licenses": [
         {
           "license": {
@@ -847,48 +791,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-cInx5Cr9O27oW+ujyI49lTRQZra/lMgWUFiKmGY3jxDncATSxzfQ6udXHkVvK4//1/PfxQTDyMjdQUIN8m6Aqg=="
+          "value": "sha512-oc6uK56CE/VktpEU+cCIKg/o25GwWXPgJjzab7kKUss23Gu3Xqw1y5XKoXnozx40rDmceF4dPXslFGH4dTEtRw=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-darwin-arm64/-/workerd-darwin-arm64-1.20261117.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "@cloudflare/workerd-darwin-arm64",
-      "version": "1.20261119.1",
-      "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-darwin-arm64@1.20261119.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/@cloudflare/workerd-darwin-arm64"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-VPOmfEmMubvw4SPcg/yDgamQXsiVAENgxeCJO8pDggRJFaF93SP0g/hktD8sbfmWBS19BO1kX1EsdgHSgRL9jA=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-darwin-arm64/-/workerd-darwin-arm64-1.20261119.1.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/workerd-darwin-arm64/-/workerd-darwin-arm64-1.20261201.1.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "@cloudflare/workerd-linux-64",
-      "version": "1.20261117.1",
+      "version": "1.20261201.1",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-linux-64@1.20261117.1",
+      "purl": "pkg:npm/%40cloudflare%2Fworkerd-linux-64@1.20261201.1",
       "licenses": [
         {
           "license": {
@@ -903,48 +819,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-gZLA8X11m/luZwn+YA3+mDu61vdxNJzpksP/QZqjydKTQ+VUCulsK5gtn9Bqst1p3KJu2kafQpJ1nDQv4B23jA=="
+          "value": "sha512-Y+ON1Pd7EFHZXu82kSHC+8/+tcBuSxGPEW0jGU6YC0xk4iY3iieHcDYe9vQDD/NulBZDNqN4eOKJHj8SVR5plQ=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-linux-64/-/workerd-linux-64-1.20261117.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "@cloudflare/workerd-linux-64",
-      "version": "1.20261119.1",
-      "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-linux-64@1.20261119.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-aaDf78smiN12Uuwtg6TG6iLVS61sLpy/7DC5PYORf2+TCYw/bygcaqqb8zQJ+XwZ3xYhm/Ws80c/yMMhCMTFYA=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-linux-64/-/workerd-linux-64-1.20261119.1.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/workerd-linux-64/-/workerd-linux-64-1.20261201.1.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "@cloudflare/workerd-linux-arm64",
-      "version": "1.20261117.1",
+      "version": "1.20261201.1",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-linux-arm64@1.20261117.1",
+      "purl": "pkg:npm/%40cloudflare%2Fworkerd-linux-arm64@1.20261201.1",
       "licenses": [
         {
           "license": {
@@ -959,48 +847,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-gxWngFojq41ULKNKb9rpWYvKotN5hT2I/xot+Bpy31cXzrwcTgtDLSMb2t75sW5BJxH7hihFvikgYb577kB3Zg=="
+          "value": "sha512-9uTVy8ArDk4hvSUlNv03tZP5la9pXPJUw50STbT2UOT40OmDEN8m/ZGAqyOB0Kki7bJwrJGBzZnTyL0x5gGFRQ=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-linux-arm64/-/workerd-linux-arm64-1.20261117.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "@cloudflare/workerd-linux-arm64",
-      "version": "1.20261119.1",
-      "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-linux-arm64@1.20261119.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/@cloudflare/workerd-linux-arm64"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-LkyAvTMcKqRUP73HRScWWwTSz3pw09um1hxR+rcGdvsGzao8IR59XXTp/tul6kFdVBL2mD8U3X6j2O8t7I4viw=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-linux-arm64/-/workerd-linux-arm64-1.20261119.1.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/workerd-linux-arm64/-/workerd-linux-arm64-1.20261201.1.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "@cloudflare/workerd-windows-64",
-      "version": "1.20261117.1",
+      "version": "1.20261201.1",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-windows-64@1.20261117.1",
+      "purl": "pkg:npm/%40cloudflare%2Fworkerd-windows-64@1.20261201.1",
       "licenses": [
         {
           "license": {
@@ -1015,48 +875,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-0OR2Btx5EDonOKvvuGDq8rxBSggxoF1ThQjbZN3vsu3GlaF/oXW5f9/iB78OgV0CzMPTi+hZgzc1NR95UJCURA=="
+          "value": "sha512-Vbvb6HttqEwIoB2SNhDfySyubnD+R8aTGv9lqEfg/AFhyqzm6llmRFUuqlCCPp3pNgRGSI1DUhqUVked0A6Pag=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-windows-64/-/workerd-windows-64-1.20261117.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "@cloudflare/workerd-windows-64",
-      "version": "1.20261119.1",
-      "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkerd-windows-64@1.20261119.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/@cloudflare/workerd-windows-64"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-y4RO3QFNWt4j4uq2kmP5tklTvdA3qOA0PXuA66vsCmEtZYYb71ldefJcq5Dt0jrexKf/i4BBaLXZMVYLnohb0g=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workerd-windows-64/-/workerd-windows-64-1.20261119.1.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/workerd-windows-64/-/workerd-windows-64-1.20261201.1.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "@cloudflare/workers-utils",
-      "version": "0.56.0",
+      "version": "0.61.0",
       "scope": "excluded",
-      "purl": "pkg:npm/%40cloudflare%2Fworkers-utils@0.56.0",
+      "purl": "pkg:npm/%40cloudflare%2Fworkers-utils@0.61.0",
       "licenses": [
         {
           "license": {
@@ -1071,11 +903,11 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-Fw3/zR+pQp+5hKn1CHIRkCYz49fyAb2qRqCq01jBGqlKL0rRnZyXYD4j0h9cjaWPYYQUOe5y6L7BNp2ZwsHg5A=="
+          "value": "sha512-xJaWBTrLAn/umnvegxIrGemY8wUnKQecmHlPKOcvOHMiLrpKklipTK1XbOk2Qzivpx5yZsiDIjAv9uU8TTIJ6Q=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/@cloudflare/workers-utils/-/workers-utils-0.56.0.tgz"
+          "value": "https://registry.npmjs.org/@cloudflare/workers-utils/-/workers-utils-0.61.0.tgz"
         }
       ]
     },
@@ -7033,34 +6865,6 @@
     },
     {
       "type": "library",
-      "name": "blake3-wasm",
-      "version": "2.1.5",
-      "scope": "excluded",
-      "purl": "pkg:npm/blake3-wasm@2.1.5",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/blake3-wasm"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-F1+K8EbfOZE49dtoPtmxUQrpXaBIl3ICvasLh+nJta0xkz+9kF/7uet9fLnwKqhDrmj6g+6K3Tw9yQPUg2ka5g=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/blake3-wasm/-/blake3-wasm-2.1.5.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "brace-expansion",
       "version": "1.1.22",
       "scope": "excluded",
@@ -7678,9 +7482,9 @@
     {
       "type": "library",
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.2",
       "scope": "excluded",
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "licenses": [
         {
           "license": {
@@ -7695,11 +7499,11 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA=="
+          "value": "sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+          "value": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz"
         }
       ]
     },
@@ -13550,9 +13354,9 @@
     {
       "type": "library",
       "name": "miniflare",
-      "version": "5.20261117.0-beta",
+      "version": "5.20261201.0-beta",
       "scope": "excluded",
-      "purl": "pkg:npm/miniflare@5.20261117.0-beta",
+      "purl": "pkg:npm/miniflare@5.20261201.0-beta",
       "licenses": [
         {
           "license": {
@@ -13567,48 +13371,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-D2ygY04wQUmbpwgBhj828piErZoj7UMlXNGr4EWQp/c1PNGHyYOh0dMIyobjwOXiD5Ifl1EaEVAoNuBHK+qtkw=="
+          "value": "sha512-fzuDddbIUf8kSsip5APBAoA3zniIrSdSiiIycXRBFB06B4zC8/++0NEeXu9JelO8ezcKsJpViM8BsL7CzNFNpQ=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/miniflare/-/miniflare-5.20261117.0-beta.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "miniflare",
-      "version": "5.20261119.0-beta",
-      "scope": "excluded",
-      "purl": "pkg:npm/miniflare@5.20261119.0-beta",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/miniflare"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-HdNQIUPgde5Yg0qFaI6iiYd0aOxAgKQTXDstkBN2G1tPBdslNrUKdySwaGdBix0IFd+yh8M0gkqzw68dIZ2Ugw=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/miniflare/-/miniflare-5.20261119.0-beta.tgz"
+          "value": "https://registry.npmjs.org/miniflare/-/miniflare-5.20261201.0-beta.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "minimatch",
-      "version": "11.0.9",
+      "version": "11.0.12",
       "scope": "excluded",
-      "purl": "pkg:npm/minimatch@11.0.9",
+      "purl": "pkg:npm/minimatch@11.0.12",
       "licenses": [
         {
           "license": {
@@ -13623,11 +13399,11 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q=="
+          "value": "sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.9.tgz"
+          "value": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.12.tgz"
         }
       ]
     },
@@ -16294,9 +16070,9 @@
     {
       "type": "library",
       "name": "terser",
-      "version": "5.50.0",
+      "version": "5.51.4",
       "scope": "excluded",
-      "purl": "pkg:npm/terser@5.50.0",
+      "purl": "pkg:npm/terser@5.51.4",
       "licenses": [
         {
           "license": {
@@ -16311,11 +16087,11 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-CN9BVxWhgS/hRxtUMjtC2uRWSTcSfQFHMDWma6sKKfIivCD91sM+FOPfvwoaRMqCSrUpe1nv3jDamd9eEQ4y+w=="
+          "value": "sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/terser/-/terser-5.50.0.tgz"
+          "value": "https://registry.npmjs.org/terser/-/terser-5.51.4.tgz"
         }
       ]
     },
@@ -16902,9 +16678,9 @@
     {
       "type": "library",
       "name": "undici",
-      "version": "7.30.1",
+      "version": "7.30.2",
       "scope": "excluded",
-      "purl": "pkg:npm/undici@7.30.1",
+      "purl": "pkg:npm/undici@7.30.2",
       "licenses": [
         {
           "license": {
@@ -16916,62 +16692,6 @@
         {
           "name": "cascadelens:lockPath",
           "value": "node_modules/undici"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/undici/-/undici-7.30.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "undici",
-      "version": "7.30.2",
-      "scope": "excluded",
-      "purl": "pkg:npm/undici@7.30.2",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/@cloudflare/workers-utils/node_modules/undici"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/undici/-/undici-7.30.2.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "undici",
-      "version": "7.30.2",
-      "scope": "excluded",
-      "purl": "pkg:npm/undici@7.30.2",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/undici"
         },
         {
           "name": "cascadelens:npmIntegrity",
@@ -17826,9 +17546,9 @@
     {
       "type": "library",
       "name": "workerd",
-      "version": "1.20261117.1",
+      "version": "1.20261201.1",
       "scope": "excluded",
-      "purl": "pkg:npm/workerd@1.20261117.1",
+      "purl": "pkg:npm/workerd@1.20261201.1",
       "licenses": [
         {
           "license": {
@@ -17843,76 +17563,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-iakDbGVtJRiErpWSM5fYT0z3spJ2Mo1x/POsEajBNLqUbTRwm8vMqbB7g8zPN2tzs6eZYNiO5ECyEnAXO9Foxw=="
+          "value": "sha512-HbaelaaUD7TvytkuIadqsHyHIV95bIdP9GCFKhcPFc1hsvBXNOAhC97cpgl9YLlWuql2AGBFzchyjxmjQv5Biw=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/workerd/-/workerd-1.20261117.1.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "workerd",
-      "version": "1.20261119.1",
-      "scope": "excluded",
-      "purl": "pkg:npm/workerd@1.20261119.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/wrangler/node_modules/workerd"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-lalSvY+ad5asqMgzA/DfrZo7wvuvOHJc/aS1UctUrwu76fJE/LkSKJlprfBu0LeU79Qai5d+xFooQA9CIfj+dQ=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/workerd/-/workerd-1.20261119.1.tgz"
+          "value": "https://registry.npmjs.org/workerd/-/workerd-1.20261201.1.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "wrangler",
-      "version": "4.164.0",
+      "version": "4.171.0",
       "scope": "excluded",
-      "purl": "pkg:npm/wrangler@4.164.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT OR Apache-2.0"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/@cloudflare/vite-plugin/node_modules/wrangler"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-WwM+DL4F+zvz1id0CAPa06CAmTb6nOq1adR+Dy5AdwDsDXH5xDjSmDUUBQQN8KgSEuPCOLvzkrdMDUODIDml1A=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/wrangler/-/wrangler-4.164.0.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "wrangler",
-      "version": "4.166.0",
-      "scope": "excluded",
-      "purl": "pkg:npm/wrangler@4.166.0",
+      "purl": "pkg:npm/wrangler@4.171.0",
       "licenses": [
         {
           "license": {
@@ -17927,20 +17591,20 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-qMz0sHGXqEC0Va8T6dAaG0ggp9tCcuHHYMUQzRKbtZg6+MPAPb6oBu1757IaeugNJHPAz+twHiA+zDyXWQLsLw=="
+          "value": "sha512-pXilcA3/5anwhJxMXvkI+FAG6s4zReAMdIVqprK14duLgAoV6/CLBsg1Zl30nUuflUCMiIWJzDvAUiFSNJDi3w=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/wrangler/-/wrangler-4.166.0.tgz"
+          "value": "https://registry.npmjs.org/wrangler/-/wrangler-4.171.0.tgz"
         }
       ]
     },
     {
       "type": "library",
       "name": "ws",
-      "version": "8.21.0",
+      "version": "8.23.1",
       "scope": "excluded",
-      "purl": "pkg:npm/ws@8.21.0",
+      "purl": "pkg:npm/ws@8.23.1",
       "licenses": [
         {
           "license": {
@@ -17955,39 +17619,11 @@
         },
         {
           "name": "cascadelens:npmIntegrity",
-          "value": "sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g=="
+          "value": "sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA=="
         },
         {
           "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/ws/-/ws-8.21.0.tgz"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "ws",
-      "version": "8.22.0",
-      "scope": "excluded",
-      "purl": "pkg:npm/ws@8.22.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "cascadelens:lockPath",
-          "value": "node_modules/@cloudflare/vite-plugin/node_modules/ws"
-        },
-        {
-          "name": "cascadelens:npmIntegrity",
-          "value": "sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg=="
-        },
-        {
-          "name": "cascadelens:resolved",
-          "value": "https://registry.npmjs.org/ws/-/ws-8.22.0.tgz"
+          "value": "https://registry.npmjs.org/ws/-/ws-8.23.1.tgz"
         }
       ]
     },
