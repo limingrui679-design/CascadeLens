@@ -20,11 +20,11 @@
   · <a href="docs/SELF_REVIEW_2026-08-20_v0.6.0.md">Inspect the evidence</a>
 </p>
 
-![CascadeLens overview showing the Suez route scenario, bounded results, and verified release scope](docs/assets/readme/overview.jpg)
+[![How monitoring capacity changes exposure coverage and hindsight error](examples/monitoring-capacity/capacity.svg)](examples/monitoring-capacity/)
 
-When a shipping route closes, an operations analyst needs to know which suppliers are exposed, how soon the disruption could reach production, and where a buffer would help. CascadeLens turns that question into a scenario another analyst can rerun. It freezes the information available at a chosen date, maps the dependencies and propagates a shock over time.
+**One monitoring slot covered 36.0% of modeled cross-sector inputs. Three covered 72.4%.** These are next-year means across 15 industries and 24 years using the previous year's ranking. A three-year minimax rule had the smallest mean hindsight gap with three slots. Last year's rule led with one or two. [Inspect the nine comparisons](examples/monitoring-capacity/summary.csv) · [Replay the archived BEA workbook](examples/monitoring-capacity/)
 
-In the Suez case, you can compare rerouting with adding inventory, see how their estimated impacts change across assumptions, and inspect the cost and feasibility of each response. The exported RiskPack keeps the graph, assumptions and results together so a reviewer can reproduce the comparison. [Explore the Suez scenario](content/cases/suez-route-restress/README.md)
+Use the [interactive workbench](https://cascadelens.limingrui2.chatgpt.site) to trace a shipping disruption, compare responses, and export the evidence behind each modeled result. [Open the Suez case](content/cases/suez-route-restress/README.md)
 
 ## 60-second Python start
 
@@ -107,6 +107,9 @@ A run takes a WorldGraph snapshot at a frozen decision cutoff and reports lower,
 | Portfolio risk | Concentration, liquidity, mandate constraints, beneficiary objectives, and fiduciary limits |
 
 The generated [capability matrix](content/cases/capability-matrix.json) maps every case to 15 analytical, engineering, decision, and domain capabilities. The [live case library](https://cascadelens.limingrui2.chatgpt.site/cases) renders the same matrix and filters from the same specifications.
+
+<details>
+<summary>Architecture, workbench and evidence protocol</summary>
 
 ## Why CascadeLens
 
@@ -286,6 +289,8 @@ flowchart LR
 The scale check is a synthetic chain engineering budget—not a production SLA or empirical-domain benchmark.
 
 [Acceptance matrix](docs/ACCEPTANCE_MATRIX.md) · [Release process](docs/RELEASE_PROCESS.md) · [Performance](docs/PERFORMANCE.md) · [Security](SECURITY.md)
+
+</details>
 
 ## Interfaces
 
