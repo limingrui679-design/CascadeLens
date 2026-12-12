@@ -8,6 +8,7 @@ import { imageSize } from "image-size";
 const repositoryRoot = fileURLToPath(new URL("../", import.meta.url));
 const documentationFiles = [
   "README.md",
+  "PROJECT_GUIDE.md",
   "docs/README.md",
   "docs/CASE_CAPABILITY_MATRIX.md",
   "packages/README.md",
@@ -62,8 +63,11 @@ test("documentation navigation has no missing local targets", async () => {
   }
 });
 
-test("README exposes the runnable path, architecture, and evidence boundary", async () => {
-  const readme = await readFile(resolve(repositoryRoot, "README.md"), "utf8");
+test("linked project guide exposes the runnable path, architecture, and evidence boundary", async () => {
+  const home = await readFile(resolve(repositoryRoot, "README.md"), "utf8");
+  assert.ok(home.includes("(PROJECT_GUIDE.md)"));
+  assert.ok(home.includes("examples/monitoring-capacity/capacity.svg"));
+  const readme = await readFile(resolve(repositoryRoot, "PROJECT_GUIDE.md"), "utf8");
   assert.match(readme, /https:\/\/cascadelens\.limingrui2\.chatgpt\.site/);
   assert.match(readme, /```mermaid/);
   assert.match(readme, /npm ci/);
@@ -86,8 +90,8 @@ test("README exposes the Python one-line install before the case library", async
   assert.match(pyproject, /requires-python = ">=3\.11"/);
 });
 
-test("README introduction explains the analytical input, outputs, and proof path", async () => {
-  const readme = await readFile(resolve(repositoryRoot, "README.md"), "utf8");
+test("project guide introduction explains the analytical input, outputs, and proof path", async () => {
+  const readme = await readFile(resolve(repositoryRoot, "PROJECT_GUIDE.md"), "utf8");
   const introduction = readme.slice(0, readme.indexOf("<table>"));
   assert.match(introduction, /WorldGraph snapshot/);
   assert.match(introduction, /frozen decision cutoff/);
@@ -97,9 +101,9 @@ test("README introduction explains the analytical input, outputs, and proof path
   assert.match(introduction, /RiskPack whose metadata and analytical outputs are recomputed/);
 });
 
-test("README prominently links every reference case", async () => {
+test("project guide prominently links every reference case", async () => {
   const [readme, caseCatalog] = await Promise.all([
-    readFile(resolve(repositoryRoot, "README.md"), "utf8"),
+    readFile(resolve(repositoryRoot, "PROJECT_GUIDE.md"), "utf8"),
     readFile(resolve(repositoryRoot, "content/cases/catalog.json"), "utf8").then(JSON.parse),
   ]);
   assert.equal(caseCatalog.cases.length, 16);
