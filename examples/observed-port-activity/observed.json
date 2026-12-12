@@ -1,0 +1,960 @@
+{
+  "rows": [
+    {
+      "year": 2019,
+      "days": 28,
+      "port": "Baltimore",
+      "pre_calls": 291,
+      "post_calls": 144,
+      "pre_daily": 5.196,
+      "post_daily": 5.143,
+      "change": -1.0309
+    },
+    {
+      "year": 2019,
+      "days": 28,
+      "port": "New York-New Jersey",
+      "pre_calls": 593,
+      "post_calls": 305,
+      "pre_daily": 10.589,
+      "post_daily": 10.893,
+      "change": 2.8668
+    },
+    {
+      "year": 2019,
+      "days": 28,
+      "port": "Norfolk",
+      "pre_calls": 197,
+      "post_calls": 95,
+      "pre_daily": 3.518,
+      "post_daily": 3.393,
+      "change": -3.5533
+    },
+    {
+      "year": 2019,
+      "days": 28,
+      "port": "Philadelphia",
+      "pre_calls": 169,
+      "post_calls": 85,
+      "pre_daily": 3.018,
+      "post_daily": 3.036,
+      "change": 0.5917
+    },
+    {
+      "year": 2019,
+      "days": 56,
+      "port": "Baltimore",
+      "pre_calls": 291,
+      "post_calls": 290,
+      "pre_daily": 5.196,
+      "post_daily": 5.179,
+      "change": -0.3436
+    },
+    {
+      "year": 2019,
+      "days": 56,
+      "port": "New York-New Jersey",
+      "pre_calls": 593,
+      "post_calls": 623,
+      "pre_daily": 10.589,
+      "post_daily": 11.125,
+      "change": 5.059
+    },
+    {
+      "year": 2019,
+      "days": 56,
+      "port": "Norfolk",
+      "pre_calls": 197,
+      "post_calls": 186,
+      "pre_daily": 3.518,
+      "post_daily": 3.321,
+      "change": -5.5838
+    },
+    {
+      "year": 2019,
+      "days": 56,
+      "port": "Philadelphia",
+      "pre_calls": 169,
+      "post_calls": 163,
+      "pre_daily": 3.018,
+      "post_daily": 2.911,
+      "change": -3.5503
+    },
+    {
+      "year": 2019,
+      "days": 84,
+      "port": "Baltimore",
+      "pre_calls": 291,
+      "post_calls": 433,
+      "pre_daily": 5.196,
+      "post_daily": 5.155,
+      "change": -0.8018
+    },
+    {
+      "year": 2019,
+      "days": 84,
+      "port": "New York-New Jersey",
+      "pre_calls": 593,
+      "post_calls": 938,
+      "pre_daily": 10.589,
+      "post_daily": 11.167,
+      "change": 5.4525
+    },
+    {
+      "year": 2019,
+      "days": 84,
+      "port": "Norfolk",
+      "pre_calls": 197,
+      "post_calls": 291,
+      "pre_daily": 3.518,
+      "post_daily": 3.464,
+      "change": -1.5228
+    },
+    {
+      "year": 2019,
+      "days": 84,
+      "port": "Philadelphia",
+      "pre_calls": 169,
+      "post_calls": 246,
+      "pre_daily": 3.018,
+      "post_daily": 2.929,
+      "change": -2.9586
+    },
+    {
+      "year": 2020,
+      "days": 28,
+      "port": "Baltimore",
+      "pre_calls": 263,
+      "post_calls": 117,
+      "pre_daily": 4.696,
+      "post_daily": 4.179,
+      "change": -11.0266
+    },
+    {
+      "year": 2020,
+      "days": 28,
+      "port": "New York-New Jersey",
+      "pre_calls": 542,
+      "post_calls": 256,
+      "pre_daily": 9.679,
+      "post_daily": 9.143,
+      "change": -5.5351
+    },
+    {
+      "year": 2020,
+      "days": 28,
+      "port": "Norfolk",
+      "pre_calls": 175,
+      "post_calls": 83,
+      "pre_daily": 3.125,
+      "post_daily": 2.964,
+      "change": -5.1429
+    },
+    {
+      "year": 2020,
+      "days": 28,
+      "port": "Philadelphia",
+      "pre_calls": 145,
+      "post_calls": 83,
+      "pre_daily": 2.589,
+      "post_daily": 2.964,
+      "change": 14.4828
+    },
+    {
+      "year": 2020,
+      "days": 56,
+      "port": "Baltimore",
+      "pre_calls": 263,
+      "post_calls": 218,
+      "pre_daily": 4.696,
+      "post_daily": 3.893,
+      "change": -17.1103
+    },
+    {
+      "year": 2020,
+      "days": 56,
+      "port": "New York-New Jersey",
+      "pre_calls": 542,
+      "post_calls": 524,
+      "pre_daily": 9.679,
+      "post_daily": 9.357,
+      "change": -3.321
+    },
+    {
+      "year": 2020,
+      "days": 56,
+      "port": "Norfolk",
+      "pre_calls": 175,
+      "post_calls": 156,
+      "pre_daily": 3.125,
+      "post_daily": 2.786,
+      "change": -10.8571
+    },
+    {
+      "year": 2020,
+      "days": 56,
+      "port": "Philadelphia",
+      "pre_calls": 145,
+      "post_calls": 154,
+      "pre_daily": 2.589,
+      "post_daily": 2.75,
+      "change": 6.2069
+    },
+    {
+      "year": 2020,
+      "days": 84,
+      "port": "Baltimore",
+      "pre_calls": 263,
+      "post_calls": 312,
+      "pre_daily": 4.696,
+      "post_daily": 3.714,
+      "change": -20.9125
+    },
+    {
+      "year": 2020,
+      "days": 84,
+      "port": "New York-New Jersey",
+      "pre_calls": 542,
+      "post_calls": 804,
+      "pre_daily": 9.679,
+      "post_daily": 9.571,
+      "change": -1.107
+    },
+    {
+      "year": 2020,
+      "days": 84,
+      "port": "Norfolk",
+      "pre_calls": 175,
+      "post_calls": 229,
+      "pre_daily": 3.125,
+      "post_daily": 2.726,
+      "change": -12.7619
+    },
+    {
+      "year": 2020,
+      "days": 84,
+      "port": "Philadelphia",
+      "pre_calls": 145,
+      "post_calls": 216,
+      "pre_daily": 2.589,
+      "post_daily": 2.571,
+      "change": -0.6897
+    },
+    {
+      "year": 2021,
+      "days": 28,
+      "port": "Baltimore",
+      "pre_calls": 279,
+      "post_calls": 152,
+      "pre_daily": 4.982,
+      "post_daily": 5.429,
+      "change": 8.9606
+    },
+    {
+      "year": 2021,
+      "days": 28,
+      "port": "New York-New Jersey",
+      "pre_calls": 609,
+      "post_calls": 307,
+      "pre_daily": 10.875,
+      "post_daily": 10.964,
+      "change": 0.821
+    },
+    {
+      "year": 2021,
+      "days": 28,
+      "port": "Norfolk",
+      "pre_calls": 153,
+      "post_calls": 87,
+      "pre_daily": 2.732,
+      "post_daily": 3.107,
+      "change": 13.7255
+    },
+    {
+      "year": 2021,
+      "days": 28,
+      "port": "Philadelphia",
+      "pre_calls": 155,
+      "post_calls": 76,
+      "pre_daily": 2.768,
+      "post_daily": 2.714,
+      "change": -1.9355
+    },
+    {
+      "year": 2021,
+      "days": 56,
+      "port": "Baltimore",
+      "pre_calls": 279,
+      "post_calls": 304,
+      "pre_daily": 4.982,
+      "post_daily": 5.429,
+      "change": 8.9606
+    },
+    {
+      "year": 2021,
+      "days": 56,
+      "port": "New York-New Jersey",
+      "pre_calls": 609,
+      "post_calls": 606,
+      "pre_daily": 10.875,
+      "post_daily": 10.821,
+      "change": -0.4926
+    },
+    {
+      "year": 2021,
+      "days": 56,
+      "port": "Norfolk",
+      "pre_calls": 153,
+      "post_calls": 166,
+      "pre_daily": 2.732,
+      "post_daily": 2.964,
+      "change": 8.4967
+    },
+    {
+      "year": 2021,
+      "days": 56,
+      "port": "Philadelphia",
+      "pre_calls": 155,
+      "post_calls": 154,
+      "pre_daily": 2.768,
+      "post_daily": 2.75,
+      "change": -0.6452
+    },
+    {
+      "year": 2021,
+      "days": 84,
+      "port": "Baltimore",
+      "pre_calls": 279,
+      "post_calls": 439,
+      "pre_daily": 4.982,
+      "post_daily": 5.226,
+      "change": 4.8984
+    },
+    {
+      "year": 2021,
+      "days": 84,
+      "port": "New York-New Jersey",
+      "pre_calls": 609,
+      "post_calls": 928,
+      "pre_daily": 10.875,
+      "post_daily": 11.048,
+      "change": 1.5873
+    },
+    {
+      "year": 2021,
+      "days": 84,
+      "port": "Norfolk",
+      "pre_calls": 153,
+      "post_calls": 245,
+      "pre_daily": 2.732,
+      "post_daily": 2.917,
+      "change": 6.7538
+    },
+    {
+      "year": 2021,
+      "days": 84,
+      "port": "Philadelphia",
+      "pre_calls": 155,
+      "post_calls": 241,
+      "pre_daily": 2.768,
+      "post_daily": 2.869,
+      "change": 3.6559
+    },
+    {
+      "year": 2022,
+      "days": 28,
+      "port": "Baltimore",
+      "pre_calls": 268,
+      "post_calls": 150,
+      "pre_daily": 4.786,
+      "post_daily": 5.357,
+      "change": 11.9403
+    },
+    {
+      "year": 2022,
+      "days": 28,
+      "port": "New York-New Jersey",
+      "pre_calls": 581,
+      "post_calls": 271,
+      "pre_daily": 10.375,
+      "post_daily": 9.679,
+      "change": -6.7126
+    },
+    {
+      "year": 2022,
+      "days": 28,
+      "port": "Norfolk",
+      "pre_calls": 162,
+      "post_calls": 89,
+      "pre_daily": 2.893,
+      "post_daily": 3.179,
+      "change": 9.8765
+    },
+    {
+      "year": 2022,
+      "days": 28,
+      "port": "Philadelphia",
+      "pre_calls": 144,
+      "post_calls": 85,
+      "pre_daily": 2.571,
+      "post_daily": 3.036,
+      "change": 18.0556
+    },
+    {
+      "year": 2022,
+      "days": 56,
+      "port": "Baltimore",
+      "pre_calls": 268,
+      "post_calls": 300,
+      "pre_daily": 4.786,
+      "post_daily": 5.357,
+      "change": 11.9403
+    },
+    {
+      "year": 2022,
+      "days": 56,
+      "port": "New York-New Jersey",
+      "pre_calls": 581,
+      "post_calls": 570,
+      "pre_daily": 10.375,
+      "post_daily": 10.179,
+      "change": -1.8933
+    },
+    {
+      "year": 2022,
+      "days": 56,
+      "port": "Norfolk",
+      "pre_calls": 162,
+      "post_calls": 175,
+      "pre_daily": 2.893,
+      "post_daily": 3.125,
+      "change": 8.0247
+    },
+    {
+      "year": 2022,
+      "days": 56,
+      "port": "Philadelphia",
+      "pre_calls": 144,
+      "post_calls": 171,
+      "pre_daily": 2.571,
+      "post_daily": 3.054,
+      "change": 18.75
+    },
+    {
+      "year": 2022,
+      "days": 84,
+      "port": "Baltimore",
+      "pre_calls": 268,
+      "post_calls": 444,
+      "pre_daily": 4.786,
+      "post_daily": 5.286,
+      "change": 10.4478
+    },
+    {
+      "year": 2022,
+      "days": 84,
+      "port": "New York-New Jersey",
+      "pre_calls": 581,
+      "post_calls": 903,
+      "pre_daily": 10.375,
+      "post_daily": 10.75,
+      "change": 3.6145
+    },
+    {
+      "year": 2022,
+      "days": 84,
+      "port": "Norfolk",
+      "pre_calls": 162,
+      "post_calls": 261,
+      "pre_daily": 2.893,
+      "post_daily": 3.107,
+      "change": 7.4074
+    },
+    {
+      "year": 2022,
+      "days": 84,
+      "port": "Philadelphia",
+      "pre_calls": 144,
+      "post_calls": 241,
+      "pre_daily": 2.571,
+      "post_daily": 2.869,
+      "change": 11.5741
+    },
+    {
+      "year": 2023,
+      "days": 28,
+      "port": "Baltimore",
+      "pre_calls": 292,
+      "post_calls": 156,
+      "pre_daily": 5.214,
+      "post_daily": 5.571,
+      "change": 6.8493
+    },
+    {
+      "year": 2023,
+      "days": 28,
+      "port": "New York-New Jersey",
+      "pre_calls": 599,
+      "post_calls": 298,
+      "pre_daily": 10.696,
+      "post_daily": 10.643,
+      "change": -0.5008
+    },
+    {
+      "year": 2023,
+      "days": 28,
+      "port": "Norfolk",
+      "pre_calls": 185,
+      "post_calls": 97,
+      "pre_daily": 3.304,
+      "post_daily": 3.464,
+      "change": 4.8649
+    },
+    {
+      "year": 2023,
+      "days": 28,
+      "port": "Philadelphia",
+      "pre_calls": 175,
+      "post_calls": 88,
+      "pre_daily": 3.125,
+      "post_daily": 3.143,
+      "change": 0.5714
+    },
+    {
+      "year": 2023,
+      "days": 56,
+      "port": "Baltimore",
+      "pre_calls": 292,
+      "post_calls": 306,
+      "pre_daily": 5.214,
+      "post_daily": 5.464,
+      "change": 4.7945
+    },
+    {
+      "year": 2023,
+      "days": 56,
+      "port": "New York-New Jersey",
+      "pre_calls": 599,
+      "post_calls": 632,
+      "pre_daily": 10.696,
+      "post_daily": 11.286,
+      "change": 5.5092
+    },
+    {
+      "year": 2023,
+      "days": 56,
+      "port": "Norfolk",
+      "pre_calls": 185,
+      "post_calls": 196,
+      "pre_daily": 3.304,
+      "post_daily": 3.5,
+      "change": 5.9459
+    },
+    {
+      "year": 2023,
+      "days": 56,
+      "port": "Philadelphia",
+      "pre_calls": 175,
+      "post_calls": 176,
+      "pre_daily": 3.125,
+      "post_daily": 3.143,
+      "change": 0.5714
+    },
+    {
+      "year": 2023,
+      "days": 84,
+      "port": "Baltimore",
+      "pre_calls": 292,
+      "post_calls": 469,
+      "pre_daily": 5.214,
+      "post_daily": 5.583,
+      "change": 7.0776
+    },
+    {
+      "year": 2023,
+      "days": 84,
+      "port": "New York-New Jersey",
+      "pre_calls": 599,
+      "post_calls": 943,
+      "pre_daily": 10.696,
+      "post_daily": 11.226,
+      "change": 4.9527
+    },
+    {
+      "year": 2023,
+      "days": 84,
+      "port": "Norfolk",
+      "pre_calls": 185,
+      "post_calls": 298,
+      "pre_daily": 3.304,
+      "post_daily": 3.548,
+      "change": 7.3874
+    },
+    {
+      "year": 2023,
+      "days": 84,
+      "port": "Philadelphia",
+      "pre_calls": 175,
+      "post_calls": 273,
+      "pre_daily": 3.125,
+      "post_daily": 3.25,
+      "change": 4.0
+    },
+    {
+      "year": 2024,
+      "days": 28,
+      "port": "Baltimore",
+      "pre_calls": 298,
+      "post_calls": 30,
+      "pre_daily": 5.321,
+      "post_daily": 1.071,
+      "change": -79.8658
+    },
+    {
+      "year": 2024,
+      "days": 28,
+      "port": "New York-New Jersey",
+      "pre_calls": 570,
+      "post_calls": 289,
+      "pre_daily": 10.179,
+      "post_daily": 10.321,
+      "change": 1.4035
+    },
+    {
+      "year": 2024,
+      "days": 28,
+      "port": "Norfolk",
+      "pre_calls": 212,
+      "post_calls": 101,
+      "pre_daily": 3.786,
+      "post_daily": 3.607,
+      "change": -4.717
+    },
+    {
+      "year": 2024,
+      "days": 28,
+      "port": "Philadelphia",
+      "pre_calls": 195,
+      "post_calls": 98,
+      "pre_daily": 3.482,
+      "post_daily": 3.5,
+      "change": 0.5128
+    },
+    {
+      "year": 2024,
+      "days": 56,
+      "port": "Baltimore",
+      "pre_calls": 298,
+      "post_calls": 81,
+      "pre_daily": 5.321,
+      "post_daily": 1.446,
+      "change": -72.8188
+    },
+    {
+      "year": 2024,
+      "days": 56,
+      "port": "New York-New Jersey",
+      "pre_calls": 570,
+      "post_calls": 607,
+      "pre_daily": 10.179,
+      "post_daily": 10.839,
+      "change": 6.4912
+    },
+    {
+      "year": 2024,
+      "days": 56,
+      "port": "Norfolk",
+      "pre_calls": 212,
+      "post_calls": 216,
+      "pre_daily": 3.786,
+      "post_daily": 3.857,
+      "change": 1.8868
+    },
+    {
+      "year": 2024,
+      "days": 56,
+      "port": "Philadelphia",
+      "pre_calls": 195,
+      "post_calls": 195,
+      "pre_daily": 3.482,
+      "post_daily": 3.482,
+      "change": 0.0
+    },
+    {
+      "year": 2024,
+      "days": 84,
+      "port": "Baltimore",
+      "pre_calls": 298,
+      "post_calls": 196,
+      "pre_daily": 5.321,
+      "post_daily": 2.333,
+      "change": -56.1521
+    },
+    {
+      "year": 2024,
+      "days": 84,
+      "port": "New York-New Jersey",
+      "pre_calls": 570,
+      "post_calls": 915,
+      "pre_daily": 10.179,
+      "post_daily": 10.893,
+      "change": 7.0175
+    },
+    {
+      "year": 2024,
+      "days": 84,
+      "port": "Norfolk",
+      "pre_calls": 212,
+      "post_calls": 323,
+      "pre_daily": 3.786,
+      "post_daily": 3.845,
+      "change": 1.5723
+    },
+    {
+      "year": 2024,
+      "days": 84,
+      "port": "Philadelphia",
+      "pre_calls": 195,
+      "post_calls": 284,
+      "pre_daily": 3.482,
+      "post_daily": 3.381,
+      "change": -2.906
+    }
+  ],
+  "paired": [
+    {
+      "year": 2019,
+      "days": 28,
+      "baltimore": -1.0309,
+      "comparison": 0.5917,
+      "difference": -1.6226,
+      "prior_gap": 1.3151,
+      "omit": {
+        "New York-New Jersey": 0.4499,
+        "Norfolk": -2.7602,
+        "Philadelphia": -0.6877
+      }
+    },
+    {
+      "year": 2019,
+      "days": 56,
+      "baltimore": -0.3436,
+      "comparison": -3.5503,
+      "difference": 3.2067,
+      "prior_gap": 1.3151,
+      "omit": {
+        "New York-New Jersey": 4.2234,
+        "Norfolk": -1.098,
+        "Philadelphia": -0.0813
+      }
+    },
+    {
+      "year": 2019,
+      "days": 84,
+      "baltimore": -0.8018,
+      "comparison": -1.5228,
+      "difference": 0.721,
+      "prior_gap": 1.3151,
+      "omit": {
+        "New York-New Jersey": 1.4389,
+        "Norfolk": -2.0488,
+        "Philadelphia": -2.7667
+      }
+    },
+    {
+      "year": 2020,
+      "days": 28,
+      "baltimore": -11.0266,
+      "comparison": -5.1429,
+      "difference": -5.8838,
+      "prior_gap": -7.8372,
+      "omit": {
+        "New York-New Jersey": -15.6966,
+        "Norfolk": -15.5005,
+        "Philadelphia": -5.6877
+      }
+    },
+    {
+      "year": 2020,
+      "days": 56,
+      "baltimore": -17.1103,
+      "comparison": -3.321,
+      "difference": -13.7892,
+      "prior_gap": -7.8372,
+      "omit": {
+        "New York-New Jersey": -14.7851,
+        "Norfolk": -18.5532,
+        "Philadelphia": -10.0212
+      }
+    },
+    {
+      "year": 2020,
+      "days": 84,
+      "baltimore": -20.9125,
+      "comparison": -1.107,
+      "difference": -19.8055,
+      "prior_gap": -7.8372,
+      "omit": {
+        "New York-New Jersey": -14.1868,
+        "Norfolk": -20.0142,
+        "Philadelphia": -13.9781
+      }
+    },
+    {
+      "year": 2021,
+      "days": 28,
+      "baltimore": 8.9606,
+      "comparison": 0.821,
+      "difference": 8.1396,
+      "prior_gap": 2.3638,
+      "omit": {
+        "New York-New Jersey": 3.0656,
+        "Norfolk": 9.5178,
+        "Philadelphia": 1.6873
+      }
+    },
+    {
+      "year": 2021,
+      "days": 56,
+      "baltimore": 8.9606,
+      "comparison": -0.4926,
+      "difference": 9.4532,
+      "prior_gap": 2.3638,
+      "omit": {
+        "New York-New Jersey": 5.0348,
+        "Norfolk": 9.5295,
+        "Philadelphia": 4.9585
+      }
+    },
+    {
+      "year": 2021,
+      "days": 84,
+      "baltimore": 4.8984,
+      "comparison": 3.6559,
+      "difference": 1.2425,
+      "prior_gap": 2.3638,
+      "omit": {
+        "New York-New Jersey": -0.3064,
+        "Norfolk": 2.2768,
+        "Philadelphia": 0.7279
+      }
+    },
+    {
+      "year": 2022,
+      "days": 28,
+      "baltimore": 11.9403,
+      "comparison": 9.8765,
+      "difference": 2.0638,
+      "prior_gap": -4.1155,
+      "omit": {
+        "New York-New Jersey": -2.0258,
+        "Norfolk": 6.2688,
+        "Philadelphia": 10.3583
+      }
+    },
+    {
+      "year": 2022,
+      "days": 56,
+      "baltimore": 11.9403,
+      "comparison": 8.0247,
+      "difference": 3.9156,
+      "prior_gap": -4.1155,
+      "omit": {
+        "New York-New Jersey": -1.447,
+        "Norfolk": 3.5119,
+        "Philadelphia": 8.8746
+      }
+    },
+    {
+      "year": 2022,
+      "days": 84,
+      "baltimore": 10.4478,
+      "comparison": 7.4074,
+      "difference": 3.0404,
+      "prior_gap": -4.1155,
+      "omit": {
+        "New York-New Jersey": 0.957,
+        "Norfolk": 2.8535,
+        "Philadelphia": 4.9368
+      }
+    },
+    {
+      "year": 2023,
+      "days": 28,
+      "baltimore": 6.8493,
+      "comparison": 0.5714,
+      "difference": 6.2779,
+      "prior_gap": 4.9896,
+      "omit": {
+        "New York-New Jersey": 4.1312,
+        "Norfolk": 6.814,
+        "Philadelphia": 4.6673
+      }
+    },
+    {
+      "year": 2023,
+      "days": 56,
+      "baltimore": 4.7945,
+      "comparison": 5.5092,
+      "difference": -0.7147,
+      "prior_gap": 4.9896,
+      "omit": {
+        "New York-New Jersey": 1.5358,
+        "Norfolk": 1.7542,
+        "Philadelphia": -0.933
+      }
+    },
+    {
+      "year": 2023,
+      "days": 84,
+      "baltimore": 7.0776,
+      "comparison": 4.9527,
+      "difference": 2.1249,
+      "prior_gap": 4.9896,
+      "omit": {
+        "New York-New Jersey": 1.3839,
+        "Norfolk": 2.6013,
+        "Philadelphia": 0.9076
+      }
+    },
+    {
+      "year": 2024,
+      "days": 28,
+      "baltimore": -79.8658,
+      "comparison": 0.5128,
+      "difference": -80.3786,
+      "prior_gap": 10.6481,
+      "omit": {
+        "New York-New Jersey": -77.7637,
+        "Norfolk": -80.8239,
+        "Philadelphia": -78.209
+      }
+    },
+    {
+      "year": 2024,
+      "days": 56,
+      "baltimore": -72.8188,
+      "comparison": 1.8868,
+      "difference": -74.7056,
+      "prior_gap": 10.6481,
+      "omit": {
+        "New York-New Jersey": -73.7622,
+        "Norfolk": -76.0644,
+        "Philadelphia": -77.0078
+      }
+    },
+    {
+      "year": 2024,
+      "days": 84,
+      "baltimore": -56.1521,
+      "comparison": 1.5723,
+      "difference": -57.7245,
+      "prior_gap": 10.6481,
+      "omit": {
+        "New York-New Jersey": -55.4853,
+        "Norfolk": -58.2079,
+        "Philadelphia": -60.4471
+      }
+    }
+  ]
+}
