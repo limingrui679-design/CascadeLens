@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 332" role="img" aria-labelledby="title desc">
+<title id="title">Baltimore relative to the pre-fitted mix · 2024</title><desc id="desc">Gap (percentage points). Pre-check 13.26, Days 1-28 -79.09, Days 29-56 -76.04, Days 57-84 -25.54</desc>
+<rect width="100%" height="100%" rx="14" fill="#f5f7f4"/><g font-family="Arial, sans-serif" fill="#172f3a">
+<text x="28" y="43" font-size="26" font-weight="bold">Baltimore relative to the pre-fitted mix</text><text x="28" y="78" font-size="20">2024 · Gap (percentage points)</text>
+<text x="28" y="129" font-size="20">Pre-check</text><rect x="261" y="111" width="488" height="20" fill="#dde5e3"/><rect x="678.94" y="111" width="70.06" height="20" fill="#225798"/><path d="M678.94 106v30" stroke="#263f49"/><text x="865" y="129" text-anchor="end" font-size="21" font-weight="bold">13.26</text>
+<text x="28" y="179" font-size="20">Days 1-28</text><rect x="261" y="161" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="161" width="417.94" height="20" fill="#903718"/><path d="M678.94 156v30" stroke="#263f49"/><text x="865" y="179" text-anchor="end" font-size="21" font-weight="bold">-79.09</text>
+<text x="28" y="229" font-size="20">Days 29-56</text><rect x="261" y="211" width="488" height="20" fill="#dde5e3"/><rect x="277.11" y="211" width="401.83" height="20" fill="#903718"/><path d="M678.94 206v30" stroke="#263f49"/><text x="865" y="229" text-anchor="end" font-size="21" font-weight="bold">-76.04</text>
+<text x="28" y="279" font-size="20">Days 57-84</text><rect x="261" y="261" width="488" height="20" fill="#dde5e3"/><rect x="543.98" y="261" width="134.97" height="20" fill="#903718"/><path d="M678.94 256v30" stroke="#263f49"/><text x="865" y="279" text-anchor="end" font-size="21" font-weight="bold">-25.54</text>
+</g></svg>

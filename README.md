@@ -35,6 +35,10 @@ How unusual was the fall in Baltimore ship calls after the March 2024 bridge col
 
 [Inspect the PortWatch series and omit one peer at a time](examples/observed-port-activity/README.md) · [Explore the separate Baltimore supply-chain scenario](content/cases/baltimore-port-restress/README.md)
 
+**[Compare recovery windows ↗](validation/README.md)** · 480 port-weeks · 6 calendar anchors
+
+The gap against a fitted mix of three ports moved from −79.09 percentage points in days 1–28 to −25.54 in days 57–84. The intervening four weeks still show a gap of −76.04 points. [Methods and results](validation/README.md)
+
 ## 60-second Python start
 
 ```bash
