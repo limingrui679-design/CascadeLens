@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import caseCatalog from "@/content/cases/catalog.json";
 import connectorCatalog from "@/content/catalog/connectors.json";
+import { PortObservations } from "./components/port-observations";
 import { PageShell } from "./components/page-shell";
 import { Eyebrow, Status } from "./components/status";
 
@@ -74,6 +75,7 @@ export default function Home() {
             <Link className="button button-secondary" href="/methodology">
               Inspect the method
             </Link>
+            <a className="text-link" href="#port-activity">Compare observed port calls ↓</a>
           </div>
           <dl className="hero-stats" aria-label="Verified repository scope">
             <div><dt>Core connectors</dt><dd>{connectorCatalog.connectors.length}</dd></div>
@@ -122,6 +124,8 @@ export default function Home() {
           </Link>
         </article>
       </section>
+
+      <PortObservations />
 
       <section className="section section-rule">
         <div className="section-heading split-heading">

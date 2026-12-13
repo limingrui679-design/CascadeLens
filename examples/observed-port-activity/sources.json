@@ -1,0 +1,68 @@
+[
+  {
+    "year": 2019,
+    "urls": [
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2019+AND+month%3C%3D6+AND+portid%3D%27port103%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2019+AND+month%3C%3D6+AND+portid%3D%27port815%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2019+AND+month%3C%3D6+AND+portid%3D%27port826%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2019+AND+month%3C%3D6+AND+portid%3D%27port901%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json"
+    ],
+    "contributing_port_days": 560,
+    "ordered_daily_sha256": "0570eeacb2c4fe2a4da2922ecaa5b667ec65a6aaf0d07fbf8d8b3b07911d0ad6"
+  },
+  {
+    "year": 2020,
+    "urls": [
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2020+AND+month%3C%3D6+AND+portid%3D%27port103%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2020+AND+month%3C%3D6+AND+portid%3D%27port815%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2020+AND+month%3C%3D6+AND+portid%3D%27port826%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2020+AND+month%3C%3D6+AND+portid%3D%27port901%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json"
+    ],
+    "contributing_port_days": 560,
+    "ordered_daily_sha256": "90a785e898ed675b9b541c3671f2ec732b5e1278bd662bcd304b1f6cfafa669d"
+  },
+  {
+    "year": 2021,
+    "urls": [
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2021+AND+month%3C%3D6+AND+portid%3D%27port103%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2021+AND+month%3C%3D6+AND+portid%3D%27port815%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2021+AND+month%3C%3D6+AND+portid%3D%27port826%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2021+AND+month%3C%3D6+AND+portid%3D%27port901%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json"
+    ],
+    "contributing_port_days": 560,
+    "ordered_daily_sha256": "3d61bca153eaaf2d04528429733dcd8cc904be8e28898b57a7c6afe11511c1b1"
+  },
+  {
+    "year": 2022,
+    "urls": [
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2022+AND+month%3C%3D6+AND+portid%3D%27port103%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2022+AND+month%3C%3D6+AND+portid%3D%27port815%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2022+AND+month%3C%3D6+AND+portid%3D%27port826%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2022+AND+month%3C%3D6+AND+portid%3D%27port901%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json"
+    ],
+    "contributing_port_days": 560,
+    "ordered_daily_sha256": "d2c42a716b45395b6c38d55edf45a4661565f3ae3c5235fc92d6c32af1d75828"
+  },
+  {
+    "year": 2023,
+    "urls": [
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2023+AND+month%3C%3D6+AND+portid%3D%27port103%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2023+AND+month%3C%3D6+AND+portid%3D%27port815%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2023+AND+month%3C%3D6+AND+portid%3D%27port826%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2023+AND+month%3C%3D6+AND+portid%3D%27port901%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json"
+    ],
+    "contributing_port_days": 560,
+    "ordered_daily_sha256": "ada777c92f85f6fe1a3d67eccb28f0a43bc544642fe4d371e412ea0c52afa9bb"
+  },
+  {
+    "year": 2024,
+    "urls": [
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2024+AND+month%3C%3D6+AND+portid%3D%27port103%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2024+AND+month%3C%3D6+AND+portid%3D%27port815%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2024+AND+month%3C%3D6+AND+portid%3D%27port826%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json",
+      "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=year%3D2024+AND+month%3C%3D6+AND+portid%3D%27port901%27&outFields=year%2Cmonth%2Cday%2Cportid%2Cportcalls&returnGeometry=false&orderByFields=year%2Cmonth%2Cday&resultRecordCount=300&f=json"
+    ],
+    "contributing_port_days": 560,
+    "ordered_daily_sha256": "67bfe2348fd371aff971c64dd7986392b3b8c1a0c4f5400a118437e887709e59"
+  }
+]

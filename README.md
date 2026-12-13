@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="https://cascadelens.limingrui2.chatgpt.site"><strong>Open the live product</strong></a>
+  · <a href="#observed-port-traffic">Compare port traffic</a>
   · <a href="#60-second-python-start">Run in 60 seconds</a>
   · <a href="#explore-all-16-cases">Explore 16 cases</a>
   · <a href="docs/README.md">Read the docs</a>
@@ -25,6 +26,18 @@
 When a shipping route closes, an operations analyst needs to know which suppliers are exposed, how soon the disruption could reach production, and where a buffer would help. CascadeLens turns that question into a scenario another analyst can rerun. It freezes the information available at a chosen date, maps the dependencies and propagates a shock over time.
 
 In the Suez case, you can compare rerouting with adding inventory, see how their estimated impacts change across assumptions, and inspect the cost and feasibility of each response. The exported RiskPack keeps the graph, assumptions and results together so a reviewer can reproduce the comparison. [Explore the Suez scenario](content/cases/suez-route-restress/README.md)
+
+## Observed port traffic
+
+How unusual was the fall in Baltimore ship calls after the March 2024 bridge collapse? Daily calls fell from **5.32 to 1.07** in the first 28 days relative to the prior eight weeks. The gap against the median change at three nearby ports was **−80.38 percentage points**. Across the five earlier years, the same calendar comparison ranged from −5.88 to +8.14 points.
+
+[![Baltimore relative port-call changes after 28, 56 and 84 days, with same-date historical ranges](examples/observed-port-activity/comparison.svg)](examples/observed-port-activity/README.md)
+
+[Inspect the PortWatch series and omit one peer at a time](examples/observed-port-activity/README.md) · [Explore the separate Baltimore supply-chain scenario](content/cases/baltimore-port-restress/README.md)
+
+**[Compare recovery windows ↗](validation/README.md)** · 480 port-weeks · 6 calendar anchors
+
+The gap against a fitted mix of three ports moved from −79.09 percentage points in days 1–28 to −25.54 in days 57–84. The intervening four weeks still show a gap of −76.04 points. [Methods and results](validation/README.md)
 
 ## 60-second Python start
 

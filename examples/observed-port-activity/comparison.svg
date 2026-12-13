@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="heading desc">
+<title id="heading">Baltimore calls relative to the median of three other ports</title>
+<desc id="desc">The 2024 gap lies below every same-date comparison from 2019 to 2023 across all three observation periods.</desc>
+<rect width="960" height="340" rx="14" fill="#0a1714"/>
+<g fill="#eef7f1" font-family="Arial, sans-serif" font-size="18">
+<text x="32" y="42" font-size="26" font-weight="bold">Change in daily ship calls relative to nearby ports</text>
+<circle cx="39" cy="76" r="6" fill="#7cf2b5"/>
+<text x="55" y="82">2024 gap</text>
+<path d="M188 76h38" stroke="#8ed7ff" stroke-width="6"/>
+<text x="238" y="82">2019 to 2023 range</text>
+<text x="922" y="82" text-anchor="end" fill="#adc5bd">Percentage points</text>
+<path d="M228.0 108v146" stroke="#28423b"/>
+<text x="228.0" y="276" text-anchor="middle" fill="#adc5bd">-80</text>
+<path d="M334.0 108v146" stroke="#28423b"/>
+<text x="334.0" y="276" text-anchor="middle" fill="#adc5bd">-60</text>
+<path d="M440.0 108v146" stroke="#28423b"/>
+<text x="440.0" y="276" text-anchor="middle" fill="#adc5bd">-40</text>
+<path d="M546.0 108v146" stroke="#28423b"/>
+<text x="546.0" y="276" text-anchor="middle" fill="#adc5bd">-20</text>
+<path d="M652.0 108v146" stroke="#8baca2"/>
+<text x="652.0" y="276" text-anchor="middle" fill="#adc5bd">0</text>
+<path d="M758.0 108v146" stroke="#28423b"/>
+<text x="758.0" y="276" text-anchor="middle" fill="#adc5bd">20</text>
+<text x="32" y="134">28 days</text>
+<path d="M620.81586 128H695.13988" stroke="#8ed7ff" stroke-width="7"/>
+<circle cx="225.99341999999996" cy="128" r="8" fill="#7cf2b5"/>
+<text x="922" y="134" fill="#7cf2b5" font-weight="bold" text-anchor="end">-80.38 pp</text>
+<text x="32" y="186">56 days</text>
+<path d="M578.91724 180H702.10196" stroke="#8ed7ff" stroke-width="7"/>
+<circle cx="256.06032" cy="180" r="8" fill="#7cf2b5"/>
+<text x="922" y="186" fill="#7cf2b5" font-weight="bold" text-anchor="end">-74.71 pp</text>
+<text x="32" y="238">84 days</text>
+<path d="M547.03085 232H668.11412" stroke="#8ed7ff" stroke-width="7"/>
+<circle cx="346.06015" cy="232" r="8" fill="#7cf2b5"/>
+<text x="922" y="238" fill="#7cf2b5" font-weight="bold" text-anchor="end">-57.72 pp</text>
+<text x="32" y="314" fill="#adc5bd" font-size="16">IMF PortWatch  ·  Each port compared with its own 56 days before March 26</text>
+</g></svg>
