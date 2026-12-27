@@ -1,6 +1,6 @@
 # Python API
 
-CascadeLens accepts ordinary dictionaries so it works naturally with JSON, notebooks, pandas exports, and NetworkX.
+CascadeLens accepts ordinary dictionaries, pandas DataFrames, and NetworkX graphs.
 
 ## Analyze a graph
 
@@ -19,6 +19,35 @@ print(result.benchmark["status"])
 ```
 
 Without separated post-event outcomes, benchmark status is `scenario_only`.
+
+## pandas
+
+Install the optional adapter from a checkout with `python -m pip install ".[pandas]"`.
+
+```python
+import pandas as pd
+from cascadelens import graph_from_pandas, verify_snapshot
+
+edges = pd.DataFrame({
+    "source": ["supplier", "supplier"],
+    "target": ["plant", "plant"],
+    "weight": [0.72, 0.25],
+})
+nodes = pd.DataFrame({
+    "id": ["supplier", "plant", "reserve"],
+    "label": pd.Categorical(["Supplier", "Plant", "Reserve"]),
+})
+snapshot = graph_from_pandas(edges, nodes, decision_cutoff="2026-01-01T00:00:00Z")
+assert not verify_snapshot(snapshot)
+assert len(snapshot["nodes"]) == 3 and len(snapshot["edges"]) == 2
+```
+
+- Edges require `source` and `target`. Omit `nodes` to infer nodes in first-seen order, using `source_label` and `target_label` when present. An explicit node table requires unique `id` values and must cover every endpoint. It also allows isolated nodes and an empty edge table.
+- IDs are compared as strings. Index labels are ignored. Each edge row gets a separate ID in input order, including duplicate rows.
+- Use unique, nonempty string column names and JSON scalar values. Categories contribute their values. Missing cells (including `None`, `pd.NA`, `NaT` and `NaN`) and infinities raise an error even in optional columns. Omit unused columns.
+- Numeric bounds follow the JSON importer. All shares must be in `[0, 1]` with `lower <= weight <= upper`. By default the weight is 0.5 and both bounds equal the weight.
+
+The source digest covers the JSON representation of the imported records. Relations retain `MODEL_INFERRED` status and the source license stays `user_provided`. Direction comes from the supplied endpoints and makes no causal claim.
 
 ## NetworkX
 
@@ -39,6 +68,7 @@ NetworkX is optional: `pip install "cascadelens[networkx] @ git+https://github.c
 | Function | Purpose |
 |---|---|
 | `load_graph` | Read JSON, CSV, or GraphML |
+| `graph_from_pandas` | Normalize an edge DataFrame and optional node DataFrame |
 | `graph_from_networkx` | Normalize a NetworkX-compatible object |
 | `seal_snapshot` / `verify_snapshot` | Content-address and validate WorldGraph |
 | `load_scenario` / `validate_scenario` | Parse and validate ShockScript |

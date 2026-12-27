@@ -1,6 +1,6 @@
 # Bring your own graph
 
-CascadeLens accepts JSON, edge-list CSV, GraphML, and NetworkX. Imported relations default to `MODEL_INFERRED`; import never upgrades user data to observed evidence or asserts redistribution rights.
+CascadeLens accepts JSON, edge-list CSV, GraphML, NetworkX, and [pandas DataFrames](../SDK.md#pandas). Imported relations default to `MODEL_INFERRED`. Import never upgrades user data to observed evidence or asserts redistribution rights.
 
 ## CSV
 

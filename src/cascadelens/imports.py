@@ -1,4 +1,4 @@
-"""Bring-your-own-graph adapters for JSON, CSV, GraphML, and NetworkX."""
+"""Bring-your-own-graph adapters for JSON, CSV, GraphML, NetworkX, and pandas."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import re
 import xml.etree.ElementTree as ET
 from collections.abc import Iterable
 from datetime import UTC, datetime
+from importlib import import_module
 from pathlib import Path
 from typing import Any, Protocol
 
@@ -313,6 +314,68 @@ def graph_from_csv(
     nodes = list(node_attrs.items())
     return _assemble(
         raw, "Imported CSV dependency graph", nodes, edges, decision_cutoff=decision_cutoff
+    )
+
+
+def graph_from_pandas(
+    edges: object,
+    nodes: object | None = None,
+    *,
+    decision_cutoff: str | None = None,
+) -> dict[str, Any]:
+    """Import directed source/target rows and optional explicit node IDs from pandas.
+
+    Index labels are ignored. Parallel edges retain their input order. Every cell
+    must be a non-missing JSON scalar, including optional attributes.
+    """
+    try:
+        pd = import_module("pandas")
+    except ModuleNotFoundError as error:
+        if error.name != "pandas":
+            raise
+        raise ImportError("Install cascadelens[pandas] to import DataFrames") from error
+
+    def records(
+        frame: Any, name: str, required: tuple[str, ...], limit: int
+    ) -> list[dict[str, Any]]:
+        if not isinstance(frame, pd.DataFrame):
+            raise TypeError(f"{name} must be a pandas DataFrame")
+        if len(frame) > limit:
+            raise ValueError(f"Imported graph exceeds {limit:,} {name}")
+        if not frame.columns.is_unique or not all(
+            isinstance(key, str) and key.strip() for key in frame.columns
+        ):
+            raise ValueError(f"{name} requires unique non-empty string column names")
+        for key in required:
+            if key not in frame.columns:
+                raise ValueError(f"{name} is missing required column {key!r}")
+        rows: list[dict[str, Any]] = frame.to_dict(orient="records")
+        for index, row in enumerate(rows):
+            for key, value in row.items():
+                if not isinstance(value, (str, int, float, bool)) or (
+                    isinstance(value, float) and not math.isfinite(value)
+                ):
+                    raise ValueError(f"{name}[{index}].{key} requires a non-missing finite scalar")
+                if key in required and not str(value).strip():
+                    raise ValueError(f"{name}[{index}].{key} cannot be blank")
+        return rows
+
+    edge_rows = records(edges, "edges", ("source", "target"), MAX_EDGES)
+    if nodes is None:
+        inferred: dict[str, dict[str, Any]] = {}
+        for row in edge_rows:
+            for key in ("source", "target"):
+                node_id = row[key]
+                label = row.get(f"{key}_label", node_id)
+                inferred.setdefault(str(node_id), {"id": node_id, "label": label})
+                if len(inferred) > MAX_NODES:
+                    raise ValueError(f"Imported graph exceeds {MAX_NODES:,} nodes")
+        node_rows = list(inferred.values())
+    else:
+        node_rows = records(nodes, "nodes", ("id",), MAX_NODES)
+    return graph_from_json(
+        {"title": "Imported pandas dependency graph", "nodes": node_rows, "edges": edge_rows},
+        decision_cutoff=decision_cutoff,
     )
 
 
