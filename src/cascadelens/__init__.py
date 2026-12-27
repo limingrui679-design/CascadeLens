@@ -13,6 +13,7 @@ from .imports import (
     graph_from_graphml,
     graph_from_json,
     graph_from_networkx,
+    graph_from_pandas,
     load_graph,
 )
 from .interventions import analyze_interventions, minimax_regret, policy_switches
@@ -34,6 +35,7 @@ __all__ = [
     "graph_from_graphml",
     "graph_from_json",
     "graph_from_networkx",
+    "graph_from_pandas",
     "load_graph",
     "load_scenario",
     "minimax_regret",

@@ -31,12 +31,14 @@ dependencies = []
 
 [project.optional-dependencies]
 networkx = ["networkx>=3.2,<4"]
+pandas = ["pandas>=2.2.2,<4"]
 notebook = ["jupyterlab>=4,<5", "networkx>=3.2,<4"]
 yaml = ["PyYAML>=6,<7"]
 dev = [
   "build>=1.2,<2",
   "coverage>=7.10,<8",
   "mypy>=1.14,<2",
+  "pandas>=2.2.2,<4",
   "pytest>=8,<9",
   "ruff>=0.9,<1",
   "types-PyYAML>=6.0,<7",
